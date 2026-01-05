@@ -162,9 +162,9 @@ positions, stepSizes = gradientDescent(
 print(
     "========== Finding the lowest value of Rosenbrock's function starting from [pi+1, pi-1] ==========="
 )
-# positions, stepSizes = steepestDescent(
-#    startTilda, rosenbrockFn, efficientStepSize, threshold=0.00000000000001
-# )
+positions, stepSizes = gradientDescent(
+    startTilda, rosenbrockFn, efficientStepSize, threshold=0.00000000000001
+)
 print("=============================")
 print(
     "========== Finding the lowest value of Himmelblau's function starting from [0, 0] ==========="
